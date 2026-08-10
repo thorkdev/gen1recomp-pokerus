@@ -7,6 +7,7 @@ spreading to its neighbors in the party after every battle.
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/33fa4239-0a2e-4e16-a564-65c3b4c0983e" />
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/99786f59-c680-4b6e-9abd-29db980ddebb" />
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/3a1dac9b-5351-4cb0-933c-0957837d9163" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/0fb63feb-e54f-4af5-9e90-c35a0ad2bd00" />
 
 Try it:
 
